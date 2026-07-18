@@ -125,7 +125,7 @@
         .obsidian-gradient {
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            background: linear-gradient(135deg, rgba(25, 31, 49, 0.7) 0%, rgba(12, 19, 36, 0.9) 100%);
+            background: linear-gradient(135deg, rgba(25, 31, 49, 0.1) 0%, rgba(12, 19, 36, 0.2) 100%);
         }
 
         .edge-highlight {
@@ -500,7 +500,7 @@
         </div>
         
         <!-- Mobile Menu Overlay -->
-        <div id="mobile-menu" class="fixed inset-0 bg-[#0a0f1d] z-[70] transform translate-x-full flex flex-col p-8 transition-transform duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-y-auto">
+        <div id="mobile-menu" class="fixed inset-0 bg-[#0a0f1d]/80 backdrop-blur-xl z-[70] transform translate-x-full flex flex-col p-8 transition-transform duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-y-auto border-l border-white/5">
             <div class="flex justify-between items-center mb-16">
                 <div class="font-headline-sm text-headline-sm font-black text-primary tracking-tighter">SK<span class="text-on-surface-variant font-light">.DEV</span></div>
                 <button class="p-2 text-primary focus:outline-none" id="mobile-menu-close">
