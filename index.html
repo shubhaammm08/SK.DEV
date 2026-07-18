@@ -491,7 +491,7 @@
             </nav>
             
             <div class="flex items-center gap-4">
-                <a class="hidden md:inline-block bg-primary text-on-primary font-label-md px-8 py-2.5 rounded-none hover:bg-on-surface transition-all uppercase tracking-widest shadow-xl"
+                <a class="hidden md:inline-block w-full sm:w-auto text-center bg-primary text-on-primary font-label-md px-8 py-2.5 rounded-none hover:bg-on-surface transition-all uppercase tracking-widest shadow-xl"
                     href="#contact">Contact</a>
                 <button id="mobile-menu-btn" class="md:hidden text-primary p-2 relative z-[60] focus:outline-none">
                     <span id="mobile-menu-icon" class="material-symbols-outlined text-3xl">menu</span>
@@ -523,7 +523,7 @@
         <!-- Hero Section -->
         <section
             class="min-h-screen flex items-start md:items-center justify-center pt-32 md:pt-0 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative dot-grid">
-            <div class="text-center space-y-8 max-w-3xl mt-0">
+            <div class="text-left md:text-center space-y-8 max-w-3xl w-full mt-0">
                 <div
                     class="inline-flex items-center gap-3 px-4 py-1.5 bg-surface-container-high border border-white/10 monolith-shadow">
                     <span
@@ -567,7 +567,7 @@
         <!-- Metrics -->
         <section class="py-16 border-y border-white/5 backdrop-blur-sm reveal">
             <div
-                class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-gutter text-center">
+                class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-6 md:gap-gutter text-center">
                 <div class="space-y-2">
                     <h3 class="font-headline-md text-headline-md text-primary glow-cyan flex justify-center">
                         <span id="metric-repos" class="glitch-hover inline-block" data-text="...">...</span>
@@ -596,15 +596,15 @@
         </section>
         <!-- Expertise (Bento) -->
         <section class="py-16 md:py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto reveal" id="expertise">
-            <div class="mb-10 md:mb-20 text-center lg:text-left">
+            <div class="mb-12 md:mb-20 text-left lg:text-left">
                 <span
-                    class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-3">01
+                    class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-2 inline-block mb-4 md:mb-6">01
                     // Engineering Core</span>
-                <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-10 text-primary"><span>Technical Precision</span></h2>
+                <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-8 md:mt-10 text-primary"><span>Technical Precision</span></h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
                 <div
-                    class="md:col-span-7 obsidian-gradient edge-highlight monolith-shadow p-6 md:p-12 flex flex-col justify-between group relative overflow-hidden border border-white/5">
+                    class="md:col-span-7 obsidian-gradient edge-highlight monolith-shadow p-8 md:p-12 flex flex-col justify-between group relative overflow-hidden border border-white/5">
                     <div class="relative z-10">
                         <div
                             class="w-16 h-16 bg-surface-container-high flex items-center justify-center mb-8 monolith-shadow">
@@ -632,7 +632,7 @@
                 </div>
                 <div class="gsap-parallax-fast md:col-span-5 flex flex-col gap-gutter">
                     <div
-                        class="flex-1 obsidian-gradient edge-highlight monolith-shadow p-5 md:p-8 border border-white/5 relative group overflow-hidden">
+                        class="flex-1 obsidian-gradient edge-highlight monolith-shadow p-8 border border-white/5 relative group overflow-hidden">
                         <span class="material-symbols-outlined text-3xl text-primary mb-4">psychology</span>
                         <h3 class="font-headline-sm text-headline-sm text-primary mb-4">AI Integration</h3>
                         <p class="font-body-md text-body-md text-on-surface-variant">
@@ -642,7 +642,7 @@
                             <span class="material-symbols-outlined text-6xl">neurology</span>
                         </div>
                     </div>
-                    <div class="flex-1 obsidian-gradient edge-highlight monolith-shadow p-5 md:p-8 border border-white/5">
+                    <div class="flex-1 obsidian-gradient edge-highlight monolith-shadow p-8 border border-white/5">
                         <span
                             class="material-symbols-outlined text-3xl text-primary mb-4">settings_input_component</span>
                         <h3 class="font-headline-sm text-headline-sm text-primary mb-4">Edge Systems</h3>
@@ -663,15 +663,15 @@
         <!-- Refined Projects -->
         <section class="py-16 md:py-32 relative reveal" id="projects">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
-                <div class="flex flex-col md:flex-row justify-between items-end mb-10 md:mb-20 gap-8">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-20 gap-8">
                     <div>
                         <span
-                            class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-3">02
+                            class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-2 inline-block mb-4 md:mb-6">02
                             // Operations</span>
-                        <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-10 text-primary"><span>Selected Projects</span></h2>
+                        <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-8 md:mt-10 text-primary"><span>Selected Projects</span></h2>
                     </div>
                     <button
-                        class="font-label-md text-primary flex items-center gap-3 group px-6 py-3 border border-white/10 bg-white/5 hover:bg-white/10 transition-all">
+                        class="w-full md:w-auto justify-center font-label-md text-primary flex items-center gap-3 group px-6 py-4 md:py-3 border border-white/10 bg-white/5 hover:bg-white/10 transition-all">
                         SYSTEM_ARCHIVE <span
                             class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
                     </button>
@@ -686,11 +686,11 @@
         </section>
         <!-- Refined Service Log -->
         <section class="py-16 md:py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative reveal" id="experience">
-            <div class="mb-10 md:mb-16">
+            <div class="mb-12 md:mb-16 text-left">
                 <span
-                    class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-3">03
+                    class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-2 inline-block mb-4 md:mb-6">03
                     // Service Log</span>
-                <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-10 text-primary"><span>Professional Experience</span></h2>
+                <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-8 md:mt-10 text-primary"><span>Professional Experience</span></h2>
             </div>
             <div
                 class="backdrop-blur-sm border border-white/10 monolith-shadow overflow-hidden font-label-md scanline relative">
@@ -703,7 +703,7 @@
                     <span
                         class="text-on-surface-variant opacity-50 text-[10px] uppercase tracking-widest">sk_kernel_v4.2.0-stable</span>
                 </div>
-                <div class="p-4 md:p-8 space-y-12 relative">
+                <div class="p-6 md:p-8 space-y-12 relative">
                     <!-- Data Connection Line -->
                     <div class="absolute left-[23px] md:left-[39px] top-0 bottom-0 w-px timeline-connector"></div>
                     <!-- Log Entry 1 -->
@@ -751,11 +751,11 @@
         <!-- Refined System Stack -->
         <section class="py-16 md:py-32 relative reveal" id="stack">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
-                <div class="mb-10 md:mb-20 text-center">
+                <div class="mb-12 md:mb-20 text-left md:text-center">
                     <span
-                        class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-3">04
+                        class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-2 inline-block mb-4 md:mb-6">04
                         // Tooling Inventory</span>
-                    <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-10 text-primary"><span>Technology Architecture</span></h2>
+                    <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-8 md:mt-10 text-primary"><span>Technology Architecture</span></h2>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
                     <!-- LANGUAGES -->
@@ -1003,9 +1003,9 @@
                 <div class="lg:col-span-5 space-y-10">
                     <div>
                         <span
-                            class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-3">05
+                            class="font-label-sm text-label-sm text-primary uppercase tracking-[0.3em] border-b-2 border-primary pb-2 inline-block mb-4 md:mb-6">05
                             // Contact</span>
-                        <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-10 text-primary"><span>Get In Touch</span></h2>
+                        <h2 class="gsap-reveal-text font-headline-lg text-headline-lg mt-8 md:mt-10 text-primary"><span>Get In Touch</span></h2>
                     </div>
                     <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md leading-relaxed">
                         Interested in collaborating? I'm available for new projects involving AI development, data architecture, and software engineering.
@@ -1028,7 +1028,7 @@
                     </div>
                 </div>
                 <div
-                    class="lg:col-span-7 obsidian-gradient rounded-2xl edge-highlight monolith-shadow p-6 md:p-12 backdrop-blur-sm border border-white/5">
+                    class="lg:col-span-7 obsidian-gradient rounded-2xl edge-highlight monolith-shadow p-8 md:p-12 backdrop-blur-sm border border-white/5">
                     <form class="space-y-8" id="contact-form">
                         <div class="text-[#39d353] font-label-md bg-[#39d353]/10 border border-[#39d353]/20 p-4 rounded-lg hidden" data-fs-success>Message sent successfully! I'll get back to you soon.</div>
                         <div class="text-error font-label-md bg-error/10 border border-error/20 p-4 rounded-lg hidden" data-fs-error></div>
@@ -1122,7 +1122,7 @@
                     // Construct the HTML for the card
                     const cardHTML = `
                     <div class="group obsidian-gradient edge-highlight monolith-shadow border border-white/5 overflow-hidden flex flex-col h-full hover:-translate-y-2 transition-transform duration-500">
-                        <div class="p-5 md:p-8 space-y-5 flex-1 flex flex-col">
+                        <div class="p-8 space-y-5 flex-1 flex flex-col">
                             <div class="flex justify-between items-start gap-4">
                                 <h4 class="font-headline-sm text-headline-sm text-primary group-hover:text-white transition-colors truncate">
                                     ${repo.name}
