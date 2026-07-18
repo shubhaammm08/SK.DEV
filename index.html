@@ -500,14 +500,23 @@
         </div>
         
         <!-- Mobile Menu Overlay -->
-        <div id="mobile-menu" class="fixed inset-0 bg-[#0a0f1d]/95 backdrop-blur-xl z-50 opacity-0 pointer-events-none transition-opacity duration-300 flex flex-col items-center justify-center">
-            <nav class="flex flex-col gap-10 items-center text-center">
-                <a class="mobile-link font-headline-sm text-2xl uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#expertise">Engineering</a>
-                <a class="mobile-link font-headline-sm text-2xl uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#projects">Projects</a>
-                <a class="mobile-link font-headline-sm text-2xl uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#experience">Experience</a>
-                <a class="mobile-link font-headline-sm text-2xl uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#stack">Stack</a>
-                <a class="mobile-link mt-6 bg-primary text-on-primary font-label-md px-12 py-4 rounded-none hover:bg-on-surface transition-all uppercase tracking-widest shadow-xl" href="#contact">Contact</a>
+        <div id="mobile-menu" class="fixed inset-0 bg-[#0a0f1d] z-[70] transform translate-x-full flex flex-col p-8 transition-transform duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] overflow-y-auto">
+            <div class="flex justify-between items-center mb-16">
+                <div class="font-headline-sm text-headline-sm font-black text-primary tracking-tighter">SK<span class="text-on-surface-variant font-light">.DEV</span></div>
+                <button class="p-2 text-primary focus:outline-none" id="mobile-menu-close">
+                    <span class="material-symbols-outlined text-3xl">close</span>
+                </button>
+            </div>
+            <nav class="flex flex-col gap-8">
+                <a class="mobile-link font-label-md text-headline-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#expertise">Engineering</a>
+                <a class="mobile-link font-label-md text-headline-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#projects">Operations</a>
+                <a class="mobile-link font-label-md text-headline-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#experience">Log</a>
+                <a class="mobile-link font-label-md text-headline-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#stack">Stack</a>
+                <a class="mobile-link font-label-md text-headline-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-all" href="#contact">Contact</a>
             </nav>
+            <div class="mt-auto pt-16 pb-8">
+                <a class="mobile-link silver-gradient w-full flex items-center justify-center text-background font-label-md py-5 uppercase tracking-[0.3em] font-bold shadow-xl rounded-lg border border-white/20" href="#contact">Initiate Protocol</a>
+            </div>
         </div>
     </header>
     <main class="relative z-10">
@@ -1364,33 +1373,29 @@
 
             // Mobile Menu Toggle Logic
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenuClose = document.getElementById('mobile-menu-close');
             const mobileMenu = document.getElementById('mobile-menu');
-            const mobileMenuIcon = document.getElementById('mobile-menu-icon');
             const mobileLinks = document.querySelectorAll('.mobile-link');
             
-            let isMenuOpen = false;
+            function openMenu() {
+                mobileMenu.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden';
+            }
             
-            function toggleMenu() {
-                isMenuOpen = !isMenuOpen;
-                if (isMenuOpen) {
-                    mobileMenu.classList.remove('opacity-0', 'pointer-events-none');
-                    mobileMenuIcon.innerText = 'close';
-                    document.body.style.overflow = 'hidden'; // prevent scrolling behind menu
-                } else {
-                    mobileMenu.classList.add('opacity-0', 'pointer-events-none');
-                    mobileMenuIcon.innerText = 'menu';
-                    document.body.style.overflow = '';
-                }
+            function closeMenu() {
+                mobileMenu.classList.add('translate-x-full');
+                document.body.style.overflow = '';
             }
             
             if (mobileMenuBtn) {
-                mobileMenuBtn.addEventListener('click', toggleMenu);
+                mobileMenuBtn.addEventListener('click', openMenu);
+            }
+            if (mobileMenuClose) {
+                mobileMenuClose.addEventListener('click', closeMenu);
             }
             
             mobileLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    if (isMenuOpen) toggleMenu();
-                });
+                link.addEventListener('click', closeMenu);
             });
             
             // Hide/Show header on scroll
